@@ -1,1 +1,113 @@
-[]
+[
+ {
+  "date": "2026-12-25",
+  "topic": "Defence ranks and gallantry awards",
+  "news": [
+   {
+    "text": "The Indian Air Force has a new training aircraft called Ankur (HTT-40). It is made in India and joined at Air Force Station Tambaram, near Chennai.",
+    "date": "22 December",
+    "remember": "HTT-40 is a trainer aircraft made by HAL (Hindustan Aeronautics Limited)"
+   },
+   {
+    "text": "Maharashtra finished on top at the 8th Khelo India Youth Games. The games were held in Telangana.",
+    "date": "22 December",
+    "remember": "8th Khelo India Youth Games: host Telangana, champion Maharashtra"
+   },
+   {
+    "text": "The very old rock-cut caves of Barabar and Nagarjuni in Bihar joined India's UNESCO Tentative List. This is a waiting list for World Heritage Sites.",
+    "date": "21 December",
+    "remember": "Barabar and Nagarjuni caves are in Jehanabad district, Bihar, and are from the Mauryan age"
+   },
+   {
+    "text": "The Government told Parliament that India plans to send its own astronauts to space in 2028. A test flight without people, called G1, is planned for early 2027.",
+    "date": "23 December",
+    "remember": "Gaganyaan is India's first human space mission"
+   },
+   {
+    "text": "ISRO received three awards in Tokyo, Japan. Its satellites help Asian countries during floods, cyclones and other disasters.",
+    "date": "16 December",
+    "remember": "ISRO won three Sentinel Asia awards"
+   }
+  ],
+  "facts": [
+   "The *Param Vir Chakra* is India's highest wartime gallantry award.",
+   "The wartime order is Param Vir Chakra, *Maha Vir Chakra*, Vir Chakra.",
+   "The highest peacetime gallantry award is the *Ashoka Chakra*. Next come the Kirti Chakra and the Shaurya Chakra.",
+   "*Major Somnath Sharma* was the first to receive the Param Vir Chakra (after his death).",
+   "The rank just above Major in the Army is *Lieutenant Colonel*.",
+   "A General in the Army is equal to an *Admiral* in the Navy.",
+   "A General in the Army is equal to an *Air Chief Marshal* in the Air Force.",
+   "India's two Field Marshals were *Sam Manekshaw* and K. M. Cariappa.",
+   "*Arjan Singh* was the only Marshal of the Indian Air Force.",
+   "The Param Vir Chakra medal was designed by *Savitri Khanolkar*."
+  ],
+  "quiz": [
+   {
+    "q": "Which state won the 8th Khelo India Youth Games in December 2026?",
+    "options": [
+     "Haryana",
+     "Telangana",
+     "Maharashtra",
+     "Rajasthan"
+    ],
+    "answer": 2,
+    "why": "Maharashtra won. Telangana was the host state.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "The Barabar and Nagarjuni caves are in which state?",
+    "options": [
+     "Bihar",
+     "Odisha",
+     "Madhya Pradesh",
+     "Karnataka"
+    ],
+    "answer": 0,
+    "why": "They are in Jehanabad district and were cut in the Mauryan age.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "What is the name of India's first human space mission?",
+    "options": [
+     "Chandrayaan",
+     "Mangalyaan",
+     "Aditya-L1",
+     "Gaganyaan"
+    ],
+    "answer": 3,
+    "why": "Gagan means sky and yaan means vehicle.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Which of these Air Force officers has the lowest rank?",
+    "options": [
+     "Wing Commander",
+     "Flying Officer",
+     "Group Captain",
+     "Flight Lieutenant"
+    ],
+    "answer": 1,
+    "why": "The order going up is Flying Officer, Flight Lieutenant, Squadron Leader, Wing Commander, Group Captain.",
+    "topic": "Defence ranks and gallantry awards"
+   },
+   {
+    "q": "Who among these won the Param Vir Chakra in the Kargil War?",
+    "options": [
+     "A. B. Tarapore",
+     "Somnath Sharma",
+     "Vikram Batra",
+     "Arun Khetarpal"
+    ],
+    "answer": 2,
+    "why": "Captain Batra's victory signal was 'Yeh Dil Maange More'.",
+    "topic": "Defence ranks and gallantry awards"
+   }
+  ],
+  "fact": "The Param Vir Chakra shows four copies of the Vajra, the thunderbolt of the god Indra.",
+  "word": {
+   "word": "Gallantry",
+   "meaning": "Great bravery, especially in battle",
+   "example": "The soldier received a medal for gallantry."
+  }
+ }
+]
