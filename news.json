@@ -109,5 +109,171 @@
    "meaning": "Great bravery, especially in battle",
    "example": "The soldier received a medal for gallantry."
   }
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Rivers, mountains and dams",
+  "news": [
+   {
+    "text": "India came first at the Asian Youth Archery Championships in Sharjah, UAE. Our young archers won 19 medals: 10 gold, 7 silver and 2 bronze.",
+    "date": "21 December",
+    "remember": "India topped the 2026 Asian Youth Archery Championships, held in Sharjah (UAE)."
+   },
+   {
+    "text": "Catherine Pollard of Guyana was sworn in as caretaker (temporary) head of the United Nations. She starts on 1 January 2027 for two months, after Antonio Guterres, and will be the first woman to lead the UN.",
+    "date": "23 December",
+    "remember": "First woman to head the UN: Catherine Pollard (caretaker Secretary-General, from 1 January 2027)."
+   },
+   {
+    "text": "India marked National Mathematics Day. It is the birthday of the great mathematician Srinivasa Ramanujan, who was born in 1887.",
+    "date": "22 December",
+    "remember": "National Mathematics Day is on 22 December, the birthday of Srinivasa Ramanujan."
+   },
+   {
+    "text": "India marked National Consumer Day. A consumer is a person who buys and uses things. This year was 40 years since the Consumer Protection Act (a law to protect buyers) of 1986.",
+    "date": "24 December",
+    "remember": "National Consumer Day is on 24 December."
+   }
+  ],
+  "facts": [
+   "The *Ganga* is the longest river in India. It is formed at Devprayag in Uttarakhand, where the Bhagirathi and the Alaknanda meet.",
+   "The *Godavari* is the longest river of South India. It is also called the Dakshin Ganga (Ganga of the South).",
+   "The *Narmada* and the Tapi flow west into the Arabian Sea. Most other big rivers of South and Central India flow east. Trick: 'NT goes West'.",
+   "The *Brahmaputra* is called the Tsangpo in Tibet. It enters India in Arunachal Pradesh and then flows through Assam.",
+   "*Kangchenjunga* is the highest peak in India (8,586 metres). It is on the border of Sikkim and Nepal, and is the third highest peak in the world.",
+   "*Anamudi* in Kerala is the highest peak in South India (2,695 metres). It is in the Western Ghats.",
+   "Bhakra Dam is on the river *Sutlej* in Himachal Pradesh. The lake behind it is called Gobind Sagar.",
+   "*Tehri Dam* in Uttarakhand is the tallest dam in India (about 260 metres). It is on the river Bhagirathi.",
+   "Hirakud Dam in Odisha is on the river *Mahanadi*. It is one of the longest dams in the world. Trick: 'a Hira (diamond) in the Maha river'.",
+   "Sardar Sarovar Dam in Gujarat is on the river *Narmada*. The Statue of Unity stands near it."
+  ],
+  "quiz": [
+   {
+    "q": "Hirakud Dam is built on which river? (AISSEE 2019)",
+    "options": [
+     "Cauvery",
+     "Krishna",
+     "Mahanadi",
+     "Sutlej"
+    ],
+    "answer": 2,
+    "why": "Hirakud Dam is on the Mahanadi in Odisha.",
+    "topic": "Rivers, mountains and dams"
+   },
+   {
+    "q": "What do we call mountains that stand in a line? (AISSEE 2023)",
+    "options": [
+     "Peak",
+     "Range",
+     "Fold mountain",
+     "Table mountain"
+    ],
+    "answer": 1,
+    "why": "A line of mountains is a range, like the Aravalli Range. A peak is just the top of a mountain.",
+    "topic": "Rivers, mountains and dams"
+   },
+   {
+    "q": "Which is the deepest ocean in the world? (AISSEE 2019)",
+    "options": [
+     "Pacific Ocean",
+     "Indian Ocean",
+     "Arctic Ocean",
+     "Antarctic Ocean"
+    ],
+    "answer": 0,
+    "why": "The Pacific is the deepest ocean. It has the Mariana Trench, the deepest place in the sea.",
+    "topic": "World: countries and currencies"
+   },
+   {
+    "q": "Singhi Chham is a dance of which state? (AISSEE 2023)",
+    "options": [
+     "Assam",
+     "Manipur",
+     "Kerala",
+     "Sikkim"
+    ],
+    "answer": 3,
+    "why": "Singhi Chham is the snow lion dance of Sikkim.",
+    "topic": "Important days, dances and music"
+   },
+   {
+    "q": "Dry ice is the solid form of which gas? (AISSEE 2019)",
+    "options": [
+     "Carbon monoxide",
+     "Carbon dioxide",
+     "Nitrous oxide",
+     "Hydrogen peroxide"
+    ],
+    "answer": 1,
+    "why": "Dry ice is frozen carbon dioxide. It turns straight into gas without melting.",
+    "topic": "Everyday science"
+   },
+   {
+    "q": "What is the motto of the Indian Navy? (AISSEE 2019)",
+    "options": [
+     "Nabha Sparsham Deeptam",
+     "Valour and Wisdom",
+     "Sham No Varunah",
+     "Sarvatra Sarvottam Suraksha"
+    ],
+    "answer": 2,
+    "why": "Sham No Varunah is a prayer to Varuna, the god of the oceans. Nabha Sparsham Deeptam is the Air Force motto.",
+    "topic": "Army, Navy and Air Force"
+   },
+   {
+    "q": "Which instrument shows how fast a vehicle is moving? (AISSEE 2023)",
+    "options": [
+     "Photometer",
+     "Odometer",
+     "Tachometer",
+     "Speedometer"
+    ],
+    "answer": 3,
+    "why": "A speedometer shows speed. An odometer shows the distance travelled.",
+    "topic": "Everyday science"
+   },
+   {
+    "q": "Rickets is caused by the lack of which vitamin? (AISSEE 2023)",
+    "options": [
+     "Vitamin D",
+     "Vitamin A",
+     "Vitamin C",
+     "Vitamin B12"
+    ],
+    "answer": 0,
+    "why": "Without enough vitamin D, bones become soft and weak. Sunlight helps our body make it.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "National Mathematics Day is the birthday of which mathematician?",
+    "options": [
+     "Aryabhata",
+     "C. V. Raman",
+     "Srinivasa Ramanujan",
+     "Homi J. Bhabha"
+    ],
+    "answer": 2,
+    "why": "It is kept on 22 December, the birthday of Srinivasa Ramanujan.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Who is set to become the first woman to head the United Nations, from 1 January 2027?",
+    "options": [
+     "Kristalina Georgieva",
+     "Catherine Pollard",
+     "Ngozi Okonjo-Iweala",
+     "Christine Lagarde"
+    ],
+    "answer": 1,
+    "why": "Catherine Pollard of Guyana will be caretaker Secretary-General for two months.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "Scientists have described a new kind of turtle that lived about 65 to 66 million years ago. Its fossil (remains turned to stone) was found near Gokak in Belagavi, Karnataka, so it was named Gokakelys eos. It folded its neck sideways to hide its head in its shell!",
+  "word": {
+   "word": "Tributary",
+   "meaning": "A smaller river or stream that flows into a bigger river.",
+   "example": "The Yamuna is a tributary of the Ganga."
+  }
  }
 ]
