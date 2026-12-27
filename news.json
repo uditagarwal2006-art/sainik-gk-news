@@ -275,5 +275,176 @@
    "meaning": "A smaller river or stream that flows into a bigger river.",
    "example": "The Yamuna is a tributary of the Ganga."
   }
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Freedom struggle",
+  "news": [
+   {
+    "text": "President Droupadi Murmu gave the Pradhan Mantri Rashtriya Bal Puraskar (a national award for children) to 22 children in New Delhi. They came from 16 States and Union Territories and did well in bravery, sports, art, science and environment.",
+    "date": "26 December",
+    "remember": "Veer Bal Diwas is on 26 December. It honours Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the two youngest sons of Guru Gobind Singh."
+   },
+   {
+    "text": "ISRO tested the big air-filled floats of the Gaganyaan crew module (the cabin where astronauts sit). The floats will keep the cabin upright after it lands in the sea. The test was done in Thiruvananthapuram.",
+    "date": "reported 27 December",
+    "remember": "Gaganyaan is India's first human space mission, and it is run by ISRO."
+   },
+   {
+    "text": "India marked Good Governance Day (Sushasan Diwas). Good governance means running a country fairly and well. The day is the birthday of former Prime Minister Atal Bihari Vajpayee.",
+    "date": "25 December",
+    "remember": "Good Governance Day is on 25 December, the birthday of Atal Bihari Vajpayee."
+   },
+   {
+    "text": "Sameer Rizvi of Uttar Pradesh hit 17 sixes in one innings against Assam in the Vijay Hazare Trophy. He broke the old record of 16 sixes, held by Ruturaj Gaikwad.",
+    "date": "24 December",
+    "remember": "The Vijay Hazare Trophy is for cricket (one-day matches between Indian state teams)."
+   },
+   {
+    "text": "India marked National PESA Day. The PESA Act of 1996 gives more power to village assemblies (Gram Sabhas) in tribal areas. The law is now 30 years old.",
+    "date": "24 December",
+    "remember": "National PESA Day is on 24 December. PESA is about Panchayats in tribal (Scheduled) areas."
+   }
+  ],
+  "facts": [
+   "The Revolt of 1857 began at *Meerut* on 10 May 1857. It is often called the First War of Independence.",
+   "The Indian National Congress was formed in *1885* in Bombay (now Mumbai). A. O. Hume helped to start it, and W. C. Bonnerjee was its first President.",
+   "*Bal Gangadhar Tilak* said, 'Swaraj is my birthright and I shall have it.' Swaraj means self-rule.",
+   "Gandhiji's first satyagraha (peaceful protest) in India was at *Champaran* in Bihar in 1917. It helped farmers who were forced to grow indigo (a plant that gives blue dye).",
+   "The Jallianwala Bagh tragedy took place in *Amritsar*, Punjab, on 13 April 1919, the day of Baisakhi.",
+   "At the Lahore session of 1929, led by *Jawaharlal Nehru*, the Congress asked for Purna Swaraj (complete freedom). 26 January 1930 was then kept as Independence Day, so 26 January was later chosen for Republic Day.",
+   "In the *Dandi March* of 1930, Gandhiji walked from Sabarmati Ashram to Dandi in Gujarat to break the unfair salt law.",
+   "The *Quit India* Movement began in August 1942. Gandhiji gave the call 'Do or Die'.",
+   "*Subhas Chandra Bose* led the Azad Hind Fauj (Indian National Army). People lovingly call him Netaji.",
+   "Gandhiji's three big movements in order are Non-Cooperation (1920), *Civil Disobedience* (1930) and Quit India (1942). Trick: 'No Cold Queues' gives N, C, Q."
+  ],
+  "quiz": [
+   {
+    "q": "Gandhiji gave the call 'Do or Die' during which movement? (practice)",
+    "options": [
+     "Non-Cooperation Movement",
+     "Quit India Movement",
+     "Swadeshi Movement",
+     "Civil Disobedience Movement"
+    ],
+    "answer": 1,
+    "why": "He gave this call in August 1942, when the Quit India Movement began.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "The Dandi March was a protest against the law on which item? (practice)",
+    "options": [
+     "Indigo",
+     "Tea",
+     "Cotton",
+     "Salt"
+    ],
+    "answer": 3,
+    "why": "Gandhiji made salt at the Dandi seashore in 1930 to break the salt law.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "Who said, 'Swaraj is my birthright and I shall have it'? (practice)",
+    "options": [
+     "Bal Gangadhar Tilak",
+     "Gopal Krishna Gokhale",
+     "Lala Lajpat Rai",
+     "Dadabhai Naoroji"
+    ],
+    "answer": 0,
+    "why": "These are the famous words of Lokmanya Tilak.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "Who was the first President of the Indian National Congress? (practice)",
+    "options": [
+     "A. O. Hume",
+     "Dadabhai Naoroji",
+     "W. C. Bonnerjee",
+     "Annie Besant"
+    ],
+    "answer": 2,
+    "why": "W. C. Bonnerjee led the first session in 1885. A. O. Hume helped to start the Congress but was not its President.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "Champaran, the place of Gandhiji's 1917 satyagraha, is in which state? (practice)",
+    "options": [
+     "Bihar",
+     "Gujarat",
+     "Punjab",
+     "West Bengal"
+    ],
+    "answer": 0,
+    "why": "Champaran is in Bihar. The protest helped indigo farmers.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "Who is known as the 'Frontier Gandhi'? (practice)",
+    "options": [
+     "Maulana Abul Kalam Azad",
+     "C. Rajagopalachari",
+     "Sardar Vallabhbhai Patel",
+     "Khan Abdul Ghaffar Khan"
+    ],
+    "answer": 3,
+    "why": "He came from the North-West Frontier and followed Gandhiji's path of non-violence.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "Jallianwala Bagh is in which city? (practice)",
+    "options": [
+     "Lahore",
+     "Delhi",
+     "Amritsar",
+     "Lucknow"
+    ],
+    "answer": 2,
+    "why": "It is in Amritsar, Punjab, near the Golden Temple.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "Rani Lakshmibai, a hero of the Revolt of 1857, was the queen of which place? (practice)",
+    "options": [
+     "Awadh",
+     "Jhansi",
+     "Gwalior",
+     "Kanpur"
+    ],
+    "answer": 1,
+    "why": "She is remembered as the brave Rani of Jhansi.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "On which date is Veer Bal Diwas kept every year?",
+    "options": [
+     "14 November",
+     "5 September",
+     "26 December",
+     "25 December"
+    ],
+    "answer": 2,
+    "why": "It is on 26 December. 14 November is Children's Day and 5 September is Teachers' Day.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Good Governance Day is the birthday of which former Prime Minister?",
+    "options": [
+     "Atal Bihari Vajpayee",
+     "Lal Bahadur Shastri",
+     "Rajiv Gandhi",
+     "Morarji Desai"
+    ],
+    "answer": 0,
+    "why": "Atal Bihari Vajpayee was born on 25 December 1924.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "When India became free on 15 August 1947, Gandhiji was not at the celebrations in Delhi. He was in Calcutta (now Kolkata), fasting and praying for peace.",
+  "word": {
+   "word": "Patriot",
+   "meaning": "A person who loves their country and is ready to help and protect it",
+   "example": "The brave patriot worked hard to make India free."
+  }
  }
 ]
