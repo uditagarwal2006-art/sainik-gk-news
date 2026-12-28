@@ -446,5 +446,166 @@
    "meaning": "A person who loves their country and is ready to help and protect it",
    "example": "The brave patriot worked hard to make India free."
   }
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Constitution and government",
+  "news": [
+   {
+    "text": "Sourav Kothari of India won the Asian Billiards title in Bangkok, Thailand. He beat Min Sithu Tun of Myanmar 4-2. He now holds the World, Asian and National titles, all won in 2026.",
+    "date": "26 December",
+    "remember": "Sourav Kothari plays billiards. Pankaj Advani is the only other Indian to win all three titles in one year."
+   },
+   {
+    "text": "The Indian Navy ship INS Ikshak visited Nacala, a port in Mozambique in Africa. It is a survey ship (a ship that measures and maps the sea) made in India. Its visit included joint training, a yoga session and meeting schoolchildren.",
+    "date": "reached on 24 December",
+    "remember": "INS Ikshak is a survey ship of the Indian Navy. Mozambique is in Africa and its capital is Maputo."
+   },
+   {
+    "text": "India's women cricketers beat South Africa by 5 wickets in the first T20 match at Benoni, South Africa. Shafali Verma made 61 runs and stayed not out. Richa Ghosh was playing her 100th T20 International.",
+    "date": "26 December",
+    "remember": "In a T20 match, each team bats for up to 20 overs. One over has 6 legal balls."
+   }
+  ],
+  "facts": [
+   "The Constitution (the book of basic rules for running India) was adopted on *26 November 1949*. We keep 26 November as Constitution Day.",
+   "The Constitution came into force (started working) on *26 January 1950*. That is why 26 January is Republic Day.",
+   "*Dr B. R. Ambedkar* was the Chairman of the Drafting Committee, the group that wrote the draft. Dr Rajendra Prasad was the President of the Constituent Assembly.",
+   "The opening part of the Constitution is called the *Preamble*. It begins with the words 'We, the People of India'.",
+   "The *President* is the head of the country. The Prime Minister is the head of the government.",
+   "The Parliament of India has three parts: the President, the *Lok Sabha* (House of the People) and the Rajya Sabha (Council of States).",
+   "The *Rajya Sabha* is a permanent House and is never dissolved (closed down). Its members serve for 6 years. The normal term of the Lok Sabha is 5 years.",
+   "The *Vice-President* of India is also the Chairman of the Rajya Sabha. The Speaker runs the meetings of the Lok Sabha.",
+   "A citizen of India can vote from the age of *18*. Lowest age to become a member: Lok Sabha 25, Rajya Sabha 30. For President it is 35. Trick: 25, 30, 35 go up in steps of 5.",
+   "The government has three branches: the Legislature makes laws, the Executive carries them out and the *Judiciary* (courts) judges by them. Trick: L-E-J. The Supreme Court in New Delhi is the highest court."
+  ],
+  "quiz": [
+   {
+    "q": "India took its National Emblem from a monument at which place? (AISSEE 2021)",
+    "options": [
+     "Kapilavastu",
+     "Sarnath",
+     "Hastinapur",
+     "Panipat"
+    ],
+    "answer": 1,
+    "why": "The emblem comes from the Lion Capital (carved top) of Emperor Ashoka's pillar at Sarnath, near Varanasi.",
+    "topic": "National symbols of India"
+   },
+   {
+    "q": "Who was the first Indian to be President of the UN General Assembly? (AISSEE 2021)",
+    "options": [
+     "V. K. Krishna Menon",
+     "Natwar Singh",
+     "Indira Gandhi",
+     "Vijaya Lakshmi Pandit"
+    ],
+    "answer": 3,
+    "why": "She was chosen in 1953. She was also the first woman in this post.",
+    "topic": "World bodies and famous firsts"
+   },
+   {
+    "q": "Which of these is a combat (fighting) aircraft? (AISSEE 2021)",
+    "options": [
+     "Tejas",
+     "Dhruv",
+     "C-17 Globemaster",
+     "Chetak"
+    ],
+    "answer": 0,
+    "why": "Tejas is a fighter jet made in India. Dhruv and Chetak are helicopters, and the C-17 is a transport plane.",
+    "topic": "Army, Navy and Air Force"
+   },
+   {
+    "q": "Which trophy is linked with football? (AISSEE 2021)",
+    "options": [
+     "Davis Cup",
+     "Deodhar Trophy",
+     "Santosh Trophy",
+     "Champions Trophy"
+    ],
+    "answer": 2,
+    "why": "Indian state teams play football for the Santosh Trophy. The Davis Cup is for tennis and the Deodhar Trophy is for cricket.",
+    "topic": "Sports and trophies"
+   },
+   {
+    "q": "Which observatory (place to study the sky) was built by King Sawai Jai Singh in the 18th century? (AISSEE 2021)",
+    "options": [
+     "Red Fort",
+     "Jantar Mantar",
+     "Qutub Minar",
+     "Taj Mahal"
+    ],
+    "answer": 1,
+    "why": "Sawai Jai Singh built Jantar Mantar observatories in Jaipur, Delhi and other cities.",
+    "topic": "Monuments and heritage"
+   },
+   {
+    "q": "Which of these diseases can spread from one person to another? (AISSEE 2021)",
+    "options": [
+     "Diabetes",
+     "Cancer",
+     "Alzheimer's disease",
+     "Chicken pox"
+    ],
+    "answer": 3,
+    "why": "Chicken pox is caused by a virus and spreads easily. Such diseases are called communicable diseases.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "What do we call fuels formed from plants and animals buried millions of years ago? (AISSEE 2021)",
+    "options": [
+     "Fossil fuels",
+     "Biomass fuels",
+     "Animate power",
+     "Potential reserves"
+    ],
+    "answer": 0,
+    "why": "Coal, petroleum and natural gas are fossil fuels.",
+    "topic": "Everyday science"
+   },
+   {
+    "q": "What is a baby kangaroo called? (AISSEE 2021)",
+    "options": [
+     "Foal",
+     "Cub",
+     "Joey",
+     "Colt"
+    ],
+    "answer": 2,
+    "why": "A joey grows in its mother's pouch. A foal is a baby horse and a colt is a young male horse.",
+    "topic": "Plants, animals and national parks"
+   },
+   {
+    "q": "INS Ikshak of the Indian Navy visited the port of Nacala in December 2026. Nacala is in which country?",
+    "options": [
+     "Mozambique",
+     "Sri Lanka",
+     "Oman",
+     "Indonesia"
+    ],
+    "answer": 0,
+    "why": "Nacala is a port in Mozambique, a country in Africa.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Sourav Kothari won an Asian title in Bangkok in December 2026. Which sport was it?",
+    "options": [
+     "Chess",
+     "Billiards",
+     "Badminton",
+     "Archery"
+    ],
+    "answer": 1,
+    "why": "He won the Asian Billiards title by beating Min Sithu Tun of Myanmar 4-2.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "The first copy of the Constitution was not typed. Prem Behari Narain Raizada wrote it by hand in beautiful letters. The artist Nandalal Bose and his students decorated its pages.",
+  "word": {
+   "word": "Amend",
+   "meaning": "To change a rule, law or piece of writing, usually to make it better",
+   "example": "Parliament can amend the Constitution when the country needs a change."
+  }
  }
 ]
