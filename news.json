@@ -607,5 +607,171 @@
    "meaning": "To change a rule, law or piece of writing, usually to make it better",
    "example": "Parliament can amend the Constitution when the country needs a change."
   }
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Human body and health",
+  "news": [
+   {
+    "text": "Pranav Venkatesh of Chennai won the World Rapid Chess Championship in Istanbul, Turkey. He scored 10 points in 13 rounds. He is only the second Indian to win the open title, after Viswanathan Anand.",
+    "date": "28 December",
+    "remember": "World Rapid Chess Champion 2026: Pranav Venkatesh. Viswanathan Anand won it in 2003 and 2017."
+   },
+   {
+    "text": "President Droupadi Murmu gave the 7th National Water Awards to 69 winners at Vigyan Bhawan, New Delhi. These awards praise good work in saving water.",
+    "date": "28 December",
+    "remember": "Best State for water resource management: Uttar Pradesh was first, Haryana second and Gujarat third."
+   },
+   {
+    "text": "India's men beat Sri Lanka by 17 runs in Pune and won the T20 cricket series 3-0. The two teams hit 39 sixes, a record for a men's T20 match between two full member teams.",
+    "date": "27 December",
+    "remember": "India won the T20 series against Sri Lanka 3-0 in December 2026."
+   },
+   {
+    "text": "DRDO finished three days of deep-dive trials of an underwater vehicle that works without a crew. It is called HEAUV (High Endurance Autonomous Underwater Vehicle). Autonomous means it can work on its own. The trials were in the Arabian Sea.",
+    "date": "announced 25 December",
+    "remember": "DRDO stands for Defence Research and Development Organisation."
+   }
+  ],
+  "facts": [
+   "An adult human body has *206* bones. A newborn baby has about 300, and some join together as the child grows.",
+   "The longest bone is the *femur* (thigh bone). The smallest is the stapes, inside the ear.",
+   "The *skin* is the largest organ of the body.",
+   "The *liver* is the largest organ inside the body. It makes bile, a juice that helps to digest fat.",
+   "The human heart has *four* chambers (rooms): two atria on top and two ventricles below.",
+   "Red blood cells carry oxygen, white blood cells fight germs, and *platelets* help blood to clot (stop flowing from a cut).",
+   "Lack of vitamin A causes *night blindness*. Lack of vitamin B1 causes beriberi, vitamin C scurvy and vitamin D rickets. Trick: A-Night, B-Beriberi, C-Scurvy, D-Rickets: 'All New Boys Can Score Dozens of Runs'.",
+   "Lack of iron causes *anaemia* (weak blood). Lack of iodine causes goitre (a swollen neck).",
+   "Malaria is spread by the female *Anopheles* mosquito. Dengue is spread by the Aedes mosquito.",
+   "A child has *20* milk teeth. A full adult set has 32 teeth."
+  ],
+  "quiz": [
+   {
+    "q": "Where in the body is the smallest bone found? (practice)",
+    "options": [
+     "Nose",
+     "Ear",
+     "Hand",
+     "Foot"
+    ],
+    "answer": 1,
+    "why": "The smallest bone is the stapes, inside the ear.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "Scurvy is caused by the lack of which vitamin? (practice)",
+    "options": [
+     "Vitamin A",
+     "Vitamin D",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "answer": 2,
+    "why": "Vitamin C prevents scurvy. Amla, oranges and lemons are rich in it.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "Which mosquito spreads dengue? (practice)",
+    "options": [
+     "Culex",
+     "Anopheles",
+     "Mansonia",
+     "Aedes"
+    ],
+    "answer": 3,
+    "why": "Aedes spreads dengue. Anopheles spreads malaria.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "Which blood cells fight germs? (practice)",
+    "options": [
+     "White blood cells",
+     "Red blood cells",
+     "Platelets",
+     "None of these"
+    ],
+    "answer": 0,
+    "why": "White blood cells are the body's soldiers.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "Goitre is caused by the lack of which mineral? (practice)",
+    "options": [
+     "Iron",
+     "Calcium",
+     "Iodine",
+     "Sodium"
+    ],
+    "answer": 2,
+    "why": "Iodine keeps the thyroid gland in the neck healthy. Iodised salt gives us iodine.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "Which gas do red blood cells carry from the lungs to all parts of the body? (practice)",
+    "options": [
+     "Nitrogen",
+     "Helium",
+     "Hydrogen",
+     "Oxygen"
+    ],
+    "answer": 3,
+    "why": "Haemoglobin in red blood cells holds the oxygen.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "How many chambers does the human heart have? (practice)",
+    "options": [
+     "Two",
+     "Four",
+     "Three",
+     "Five"
+    ],
+    "answer": 1,
+    "why": "There are two atria and two ventricles.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "Which of these foods is the best source of protein? (practice)",
+    "options": [
+     "Pulses (dal)",
+     "Rice",
+     "Sugar",
+     "Butter"
+    ],
+    "answer": 0,
+    "why": "Pulses are rich in protein, which helps the body to grow and repair itself.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "Who won the World Rapid Chess Championship in December 2026?",
+    "options": [
+     "Arjun Erigaisi",
+     "D. Gukesh",
+     "Pranav Venkatesh",
+     "R. Praggnanandhaa"
+    ],
+    "answer": 2,
+    "why": "Pranav Venkatesh of Chennai won the title in Istanbul.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Which state came first for water resource management at the 7th National Water Awards?",
+    "options": [
+     "Uttar Pradesh",
+     "Haryana",
+     "Gujarat",
+     "Tamil Nadu"
+    ],
+    "answer": 0,
+    "why": "Uttar Pradesh was first, Haryana second and Gujarat third.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "The cornea, the clear front part of the eye, has no blood vessels. It takes most of its oxygen straight from the air!",
+  "word": {
+   "word": "Immunity",
+   "meaning": "The power of the body to fight off a disease",
+   "example": "Vaccines help to build our immunity against some diseases."
+  }
  }
 ]
