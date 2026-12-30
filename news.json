@@ -773,5 +773,166 @@
    "meaning": "The power of the body to fight off a disease",
    "example": "Vaccines help to build our immunity against some diseases."
   }
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Plants, animals and national parks",
+  "news": [
+   {
+    "text": "ISRO finished the environment tests of the Gaganyaan G1 Orbital Module (the part that will go around the Earth). These tests check that it can face the tough conditions of launch and space. G1 will fly without any people, and is planned for early 2027.",
+    "date": "27 December",
+    "remember": "G1 is the first test flight of Gaganyaan without a crew (people on board)."
+   },
+   {
+    "text": "Charvi Anilkumar, a 12-year-old Indian chess player, gained 143.2 rating points at the World Rapid Chess Championship in Istanbul, Turkey. A rating is a number that shows how strong a player is.",
+    "date": "reported 29 December",
+    "remember": "The World Rapid Chess Championship 2026 was held in Istanbul, Turkey."
+   },
+   {
+    "text": "Registration is open for Pariksha Pe Charcha 2027, the Prime Minister's talk with students about exams. This is the 10th edition. Students can register on the MyGov website until 12 January 2027.",
+    "date": "reported 29 December",
+    "remember": "Pariksha Pe Charcha means 'discussion on exams'. The 2027 edition is the 10th."
+   }
+  ],
+  "facts": [
+   "India's first national park is *Jim Corbett* National Park in Uttarakhand. It was set up in 1936 as Hailey National Park. Trick: Corbett Came first.",
+   "Kaziranga National Park in Assam is famous for the *one-horned rhinoceros*.",
+   "Gir in *Gujarat* is the only place in the world where Asiatic lions live in the wild. Trick: G for Gir, G for Gujarat.",
+   "Keibul Lamjao in *Manipur* is a floating national park on Loktak Lake. It is the home of the sangai deer.",
+   "The Sundarbans in West Bengal is famous for *mangrove* forests (trees that grow in salty, muddy water) and the Royal Bengal Tiger.",
+   "Hemis in *Ladakh* is the largest national park in India. It is known for the snow leopard.",
+   "Cheetahs from Namibia were released in *Kuno* National Park, Madhya Pradesh, on 17 September 2022.",
+   "Project Tiger was started in *1973* to save tigers in India.",
+   "The *blue whale* is the largest animal in the world. The ostrich is the largest bird.",
+   "Green plants make their own food by *photosynthesis*. They use sunlight, water and carbon dioxide, and give out oxygen."
+  ],
+  "quiz": [
+   {
+    "q": "Which animal can live for many days in the desert without drinking water? (AISSEE 2023)",
+    "options": [
+     "Horse",
+     "Cow",
+     "Buffalo",
+     "Camel"
+    ],
+    "answer": 3,
+    "why": "A camel's body loses very little water. Its hump stores fat, not water.",
+    "topic": "Plants, animals and national parks"
+   },
+   {
+    "q": "In which of these animals does the father carry the babies until they are born? (AISSEE 2023)",
+    "options": [
+     "Dolphin",
+     "Whale",
+     "Sea horse",
+     "Tortoise"
+    ],
+    "answer": 2,
+    "why": "The male sea horse keeps the eggs in a pouch (a small bag) on his body.",
+    "topic": "Plants, animals and national parks"
+   },
+   {
+    "q": "Which animal was the mascot (lucky symbol) of the 1982 Asian Games in Delhi? (AISSEE 2023)",
+    "options": [
+     "Elephant",
+     "Lion",
+     "Panda",
+     "Tiger"
+    ],
+    "answer": 0,
+    "why": "The mascot was a baby elephant called Appu.",
+    "topic": "Sports and trophies"
+   },
+   {
+    "q": "Which is the second highest civilian award of India? (AISSEE 2023)",
+    "options": [
+     "Arjuna Award",
+     "Padma Vibhushan",
+     "Bharat Ratna",
+     "Ashok Chakra"
+    ],
+    "answer": 1,
+    "why": "Bharat Ratna is the highest civilian award. Padma Vibhushan comes next.",
+    "topic": "Books, authors and awards"
+   },
+   {
+    "q": "Who was the first sportsperson to get the Padma Vibhushan, in 2007? (AISSEE 2023)",
+    "options": [
+     "Sunil Gavaskar",
+     "Kapil Dev",
+     "Sachin Tendulkar",
+     "Viswanathan Anand"
+    ],
+    "answer": 3,
+    "why": "Viswanathan Anand is a chess champion. Sachin Tendulkar got the award in 2008.",
+    "topic": "Sports and trophies"
+   },
+   {
+    "q": "Which nuclear scientist was the first Director of the Tata Institute of Fundamental Research (TIFR)? (AISSEE 2023)",
+    "options": [
+     "Srinivasa Ramanujan",
+     "Vikram Sarabhai",
+     "Homi J. Bhabha",
+     "Aryabhata"
+    ],
+    "answer": 2,
+    "why": "Homi J. Bhabha started TIFR in 1945. He is called the father of India's nuclear programme.",
+    "topic": "Inventions and scientists"
+   },
+   {
+    "q": "In which year was the United Nations (UN) set up? (AISSEE 2023)",
+    "options": [
+     "1944",
+     "1945",
+     "1946",
+     "1947"
+    ],
+    "answer": 1,
+    "why": "The UN was set up on 24 October 1945. We keep 24 October as UN Day.",
+    "topic": "World bodies and famous firsts"
+   },
+   {
+    "q": "Which sport is played on a board with small wheels? (AISSEE 2023)",
+    "options": [
+     "Skateboarding",
+     "Sky diving",
+     "Skating",
+     "Paramotoring"
+    ],
+    "answer": 0,
+    "why": "A skateboard is a short board with four small wheels. In skating, the wheels are on the shoes.",
+    "topic": "Sports and trophies"
+   },
+   {
+    "q": "How many people will travel on ISRO's Gaganyaan G1 flight?",
+    "options": [
+     "One",
+     "None",
+     "Two",
+     "Three"
+    ],
+    "answer": 1,
+    "why": "G1 is a test flight without people. It will check that the spacecraft is safe.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Charvi Anilkumar, aged 12, was in the news in December 2026. Which game does she play?",
+    "options": [
+     "Badminton",
+     "Archery",
+     "Chess",
+     "Table tennis"
+    ],
+    "answer": 2,
+    "why": "She gained 143.2 rating points at the World Rapid Chess Championship in Istanbul.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "An octopus has three hearts, and its blood is blue. The blue colour comes from copper in its blood.",
+  "word": {
+   "word": "Habitat",
+   "meaning": "The natural home of a plant or an animal.",
+   "example": "The desert is the habitat of the camel."
+  }
  }
 ]
