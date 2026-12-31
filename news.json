@@ -934,5 +934,166 @@
    "meaning": "The natural home of a plant or an animal.",
    "example": "The desert is the habitat of the camel."
   }
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space and ISRO",
+  "news": [
+   {
+    "text": "Magnus Carlsen of Norway won the World Blitz Chess Championship in Istanbul, Turkey. Blitz means very fast chess. He beat Ediz Gurel of Turkey in the final. It is his 10th World Blitz title.",
+    "date": "30 December",
+    "remember": "World Blitz Chess Champion 2026 is Magnus Carlsen (Norway)."
+   },
+   {
+    "text": "India's R Praggnanandhaa beat Magnus Carlsen in a game at the World Blitz Chess Championship. He did not reach the semi-finals, but it was a big win over a great champion.",
+    "date": "29 December",
+    "remember": "R Praggnanandhaa is an Indian chess player."
+   },
+   {
+    "text": "The Government shared a review of India's space work in 2026. One big moment was Vikram-I, made by the company Skyroot Aerospace. It flew from Sriharikota on 18 July 2026.",
+    "date": "30 December",
+    "remember": "Vikram-I made India's first private orbital launch (a launch by a private company that puts satellites into orbit)."
+   }
+  ],
+  "facts": [
+   "ISRO, India's space agency, was set up on *15 August 1969*. Trick: it shares its birthday with Independence Day.",
+   "The headquarters (main office) of ISRO is in *Bengaluru*.",
+   "*Dr Vikram Sarabhai* is called the Father of the Indian Space Programme.",
+   "India's first satellite was *Aryabhata*. It was launched on 19 April 1975 from the Soviet Union.",
+   "*Rakesh Sharma* was the first Indian to go to space, in 1984.",
+   "*Shubhanshu Shukla* was the first Indian to visit the International Space Station, in June 2025.",
+   "India's main rocket launch centre is the Satish Dhawan Space Centre at *Sriharikota*, Andhra Pradesh.",
+   "Chandrayaan-3 landed near the Moon's south pole on *23 August 2023*. This day is now National Space Day.",
+   "*Mangalyaan* was India's first mission to Mars. It reached Mars in September 2014, on India's very first try.",
+   "*Aditya-L1* is India's first space mission to study the Sun. Trick: Chandra = Moon, Mangal = Mars, Aditya = Sun."
+  ],
+  "quiz": [
+   {
+    "q": "How many days does the Earth take to go once around the Sun? (AISSEE 2024)",
+    "options": [
+     "365",
+     "365 1/4",
+     "365 1/2",
+     "365 1/3"
+    ],
+    "answer": 1,
+    "why": "It takes about 365 1/4 days. The extra quarter days add up to one leap day every 4 years.",
+    "topic": "Space and ISRO"
+   },
+   {
+    "q": "How many spokes are in the wheel on India's national flag? (AISSEE 2024)",
+    "options": [
+     "26",
+     "21",
+     "28",
+     "24"
+    ],
+    "answer": 3,
+    "why": "The Ashoka Chakra has 24 spokes.",
+    "topic": "National symbols of India"
+   },
+   {
+    "q": "What is the profession (job) of Wahida Prism? (AISSEE 2024)",
+    "options": [
+     "Doctor",
+     "Software engineer",
+     "Chef",
+     "Teacher"
+    ],
+    "answer": 0,
+    "why": "She became known as a doctor in the Indian Navy.",
+    "topic": "Army, Navy and Air Force"
+   },
+   {
+    "q": "Bihu is a dance of which state? (AISSEE 2024)",
+    "options": [
+     "Gujarat",
+     "Bihar",
+     "Assam",
+     "Punjab"
+    ],
+    "answer": 2,
+    "why": "Bihu is the folk dance and harvest festival of Assam.",
+    "topic": "Important days, dances and music"
+   },
+   {
+    "q": "Who wrote 'The Man-Eater of Malgudi'? (AISSEE 2024)",
+    "options": [
+     "Rabindranath Tagore",
+     "R.K. Narayan",
+     "Ruskin Bond",
+     "G.V. Desani"
+    ],
+    "answer": 1,
+    "why": "R.K. Narayan made up the town of Malgudi for his stories.",
+    "topic": "Books, authors and awards"
+   },
+   {
+    "q": "How many gold medals did India win at the Asian Games held in 2023? (AISSEE 2024)",
+    "options": [
+     "14",
+     "42",
+     "52",
+     "28"
+    ],
+    "answer": 3,
+    "why": "India won 28 golds and 107 medals in all at Hangzhou, China.",
+    "topic": "Sports and trophies"
+   },
+   {
+    "q": "Which of these is called the best friend of the soil? (AISSEE 2024)",
+    "options": [
+     "Earthworms",
+     "Birds",
+     "Insects",
+     "Snakes"
+    ],
+    "answer": 0,
+    "why": "Earthworms loosen the soil and make it rich.",
+    "topic": "Plants, animals and national parks"
+   },
+   {
+    "q": "Which of these is a non-renewable resource (one that can run out)? (AISSEE 2024)",
+    "options": [
+     "Wind",
+     "Solar energy",
+     "Petrol",
+     "Bio-gas"
+    ],
+    "answer": 2,
+    "why": "Petrol comes from crude oil, which takes millions of years to form.",
+    "topic": "Environment and weather"
+   },
+   {
+    "q": "Who won the World Blitz Chess Championship in December 2026?",
+    "options": [
+     "Magnus Carlsen",
+     "Ediz Gurel",
+     "R Praggnanandhaa",
+     "Viswanathan Anand"
+    ],
+    "answer": 0,
+    "why": "Carlsen beat Ediz Gurel in the final in Istanbul.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Which company made Vikram-I, the rocket of India's first private orbital launch in 2026?",
+    "options": [
+     "Hindustan Aeronautics Limited",
+     "Skyroot Aerospace",
+     "Bharat Electronics Limited",
+     "Air India"
+    ],
+    "answer": 1,
+    "why": "Skyroot Aerospace is a private company from Hyderabad.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "In 1963, India's first rocket launch took place at Thumba, a fishing village in Kerala. Some rocket parts were carried on a bicycle, and a church building was used as a workplace!",
+  "word": {
+   "word": "Orbit",
+   "meaning": "the curved path that one object takes around another in space",
+   "example": "The Moon moves in an orbit around the Earth."
+  }
  }
 ]
