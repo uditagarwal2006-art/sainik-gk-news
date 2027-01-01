@@ -1095,5 +1095,166 @@
    "meaning": "the curved path that one object takes around another in space",
    "example": "The Moon moves in an orbit around the Earth."
   }
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Sports and trophies",
+  "news": [
+   {
+    "text": "India's men's cricket team got a direct place in the 2028 Los Angeles Olympics. Cricket is coming back to the Olympics after 128 years, in the short T20 form.",
+    "date": "31 December",
+    "remember": "The 2028 Summer Olympics will be in Los Angeles, USA. Cricket was last played at the Olympics in 1900."
+   },
+   {
+    "text": "DRDO tested a new version of the Pinaka Long Range Guided Rocket at Chandipur, Odisha. Guided means it can be steered towards its target. It hit the target very accurately.",
+    "date": "29 December",
+    "remember": "Pinaka is a rocket system made in India. DRDO stands for Defence Research and Development Organisation."
+   },
+   {
+    "text": "India won both the men's and women's titles at the Throwball International Cup 2026 in Itanagar. Our men beat Bangladesh and our women beat Sri Lanka in the finals.",
+    "date": "reported 31 December",
+    "remember": "Itanagar, the host city, is the capital of Arunachal Pradesh."
+   }
+  ],
+  "facts": [
+   "*National Sports Day* is on 29 August. It is the birthday of the hockey star Major Dhyan Chand.",
+   "India's highest sports award is the *Major Dhyan Chand Khel Ratna*.",
+   "The *Dronacharya Award* is for sports coaches, and the Arjuna Award is for players. Trick: in the Mahabharata, Drona was the teacher and Arjuna was his student.",
+   "The Olympic flag has *five* rings. They stand for five parts of the world joined together by sport.",
+   "*Abhinav Bindra* won India's first individual Olympic gold medal. It was in shooting, at Beijing in 2008.",
+   "*Neeraj Chopra* won India's first Olympic gold in athletics. It was in javelin throw, at the Tokyo Games held in 2021.",
+   "*Karnam Malleswari* was the first Indian woman to win an Olympic medal. She won a bronze in weightlifting at Sydney in 2000.",
+   "The Ranji Trophy is for *cricket*. It is named after the cricketer Ranjitsinhji.",
+   "The *Thomas Cup* is for men's badminton teams. The Uber Cup is for women's badminton teams. Trick: Thomas is a boy's name.",
+   "The first Asian Games were held in *New Delhi* in 1951. At the 2026 Asian Games in Aichi-Nagoya, Japan, India came 4th with 85 medals."
+  ],
+  "quiz": [
+   {
+    "q": "Which of these trophies is linked with football? (AISSEE 2021)",
+    "options": [
+     "Davis Cup",
+     "Santosh Trophy",
+     "Deodhar Trophy",
+     "Champions Trophy"
+    ],
+    "answer": 1,
+    "why": "The Santosh Trophy is for state football teams. The Davis Cup is for tennis and the Deodhar Trophy is for cricket.",
+    "topic": "Sports and trophies"
+   },
+   {
+    "q": "Which of these is a tribal community of India? (AISSEE 2021)",
+    "options": [
+     "Pandits",
+     "Punjabi",
+     "Bhil",
+     "Jaat"
+    ],
+    "answer": 2,
+    "why": "The Bhils live mainly in Rajasthan, Gujarat, Madhya Pradesh and Maharashtra.",
+    "topic": "Ancient and medieval India"
+   },
+   {
+    "q": "Vasdev Mohi won the 29th Saraswati Samman (a big prize for writing) for which book? (AISSEE 2021)",
+    "options": [
+     "Chequebook",
+     "Lost Children Archive",
+     "The Stranger Diaries",
+     "A Song for a New Day"
+    ],
+    "answer": 0,
+    "why": "Chequebook is his book of short stories in the Sindhi language.",
+    "topic": "Books, authors and awards"
+   },
+   {
+    "q": "Which part of the body has no sweat glands? (AISSEE 2021)",
+    "options": [
+     "Scalp",
+     "Armpits",
+     "Palms",
+     "Lips"
+    ],
+    "answer": 3,
+    "why": "Lips have no sweat glands, so they dry out easily.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "What are clouds mostly made of? (AISSEE 2021)",
+    "options": [
+     "Dust",
+     "Water droplets",
+     "Snow",
+     "Smog"
+    ],
+    "answer": 1,
+    "why": "Clouds are made of tiny water droplets. Very high, cold clouds can also have ice crystals.",
+    "topic": "Environment and weather"
+   },
+   {
+    "q": "How do ants know which ants belong to their own nest? (AISSEE 2021)",
+    "options": [
+     "By colour",
+     "By height",
+     "By smell",
+     "By face"
+    ],
+    "answer": 2,
+    "why": "Ants from one nest share the same smell. They sense it with their antennae (feelers).",
+    "topic": "Plants, animals and national parks"
+   },
+   {
+    "q": "Which parts of the tongue help us taste food? (AISSEE 2021)",
+    "options": [
+     "Taste buds",
+     "Teeth",
+     "Sphincters",
+     "Skin"
+    ],
+    "answer": 0,
+    "why": "Taste buds sense sweet, sour, salty, bitter and umami (savoury) tastes.",
+    "topic": "Human body and health"
+   },
+   {
+    "q": "What is the correct order of the first four months of the Saka calendar? (AISSEE 2021)",
+    "options": [
+     "Vaishakha, Jyaishtha, Ashadha, Chaitra",
+     "Ashadha, Chaitra, Jyaishtha, Vaishakha",
+     "Jyaishtha, Ashadha, Chaitra, Vaishakha",
+     "Chaitra, Vaishakha, Jyaishtha, Ashadha"
+    ],
+    "answer": 3,
+    "why": "Chaitra is the first month. The Saka calendar is India's national calendar.",
+    "topic": "National symbols of India"
+   },
+   {
+    "q": "India's men's cricket team has got a place in the 2028 Olympics. Which city will host these Games?",
+    "options": [
+     "Los Angeles",
+     "Paris",
+     "Tokyo",
+     "London"
+    ],
+    "answer": 0,
+    "why": "Los Angeles is in the USA. Cricket returns to the Olympics there.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "In December 2026, DRDO tested the Pinaka guided rocket at Chandipur. Chandipur is in which state?",
+    "options": [
+     "Kerala",
+     "Odisha",
+     "Gujarat",
+     "Goa"
+    ],
+    "answer": 1,
+    "why": "Chandipur is on the coast of Odisha. India tests many rockets and missiles there.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "Golf has been played on the Moon! In 1971, the astronaut Alan Shepard of the Apollo 14 mission hit golf balls there.",
+  "word": {
+   "word": "Stamina",
+   "meaning": "The strength to keep doing something hard for a long time",
+   "example": "A marathon runner needs great stamina."
+  }
  }
 ]
