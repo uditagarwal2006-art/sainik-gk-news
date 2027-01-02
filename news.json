@@ -1256,5 +1256,176 @@
    "meaning": "The strength to keep doing something hard for a long time",
    "example": "A marathon runner needs great stamina."
   }
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Monuments and heritage",
+  "news": [
+   {
+    "text": "India will host the first World Girmitiya Games in Kolkata. More than 500 athletes from 12 countries are expected. Girmitiyas were Indian workers who were taken to faraway lands like Fiji and Mauritius long ago.",
+    "date": "3 to 5 January",
+    "remember": "The first World Girmitiya Games are in Kolkata, West Bengal."
+   },
+   {
+    "text": "DRDO marked its 69th Foundation Day. It makes defence equipment for India, such as the Agni and Prithvi missiles.",
+    "date": "1 January",
+    "remember": "DRDO (Defence Research and Development Organisation) was set up in 1958."
+   },
+   {
+    "text": "Two new fast patrol ships (ships that guard the sea), Parakram and Prashast, were put into the water in Mumbai. They are the first two of 14 such ships for the Indian Coast Guard.",
+    "date": "reported 31 December",
+    "remember": "Parakram and Prashast are being built for the Indian Coast Guard by Mazagon Dock, Mumbai."
+   },
+   {
+    "text": "President Droupadi Murmu gave her assent (approval) to a new anti-doping law. Doping means using banned medicines to do better in sport. People who sell such substances to players can be punished.",
+    "date": "reported 1 January",
+    "remember": "A bill passed by Parliament becomes a law after the President's assent."
+   },
+   {
+    "text": "Assam started an online dashboard (a page of charts) that shows how much greenhouse gas each district gives out. These gases trap heat and warm the Earth. Assam is the second state to do this, after Gujarat.",
+    "date": "29 December",
+    "remember": "Greenhouse gases, such as carbon dioxide, trap heat. Assam is also home to Kaziranga National Park, famous for the one-horned rhinoceros."
+   }
+  ],
+  "facts": [
+   "The *Taj Mahal* in Agra was built by Shah Jahan in memory of his wife Mumtaz Mahal. It stands on the bank of the Yamuna.",
+   "The Red Fort in Delhi was also built by *Shah Jahan*. The Prime Minister hoists the flag there on 15 August.",
+   "The Qutub Minar in Delhi was started by *Qutb-ud-din Aibak* and completed by Iltutmish. Trick: A comes before I, so Aibak began it and Iltutmish came next.",
+   "The Sun Temple at Konark is in *Odisha*. It is shaped like a huge chariot with 24 wheels.",
+   "The Ajanta and Ellora caves are in *Maharashtra*. The Kailasa temple at Ellora was cut out of one giant rock.",
+   "The Hawa Mahal (Palace of Winds) is in *Jaipur*, Rajasthan.",
+   "The Gateway of India is in *Mumbai* and India Gate is in New Delhi. Trick: the Gateway is by the sea, where ships came in.",
+   "The Charminar is in *Hyderabad*. Its name means four towers. Golconda Fort is also in Hyderabad.",
+   "The Statue of Unity in Gujarat shows *Sardar Vallabhbhai Patel*. It is 182 metres tall, the tallest statue in the world.",
+   "The Great Stupa at Sanchi is in *Madhya Pradesh*. Emperor Ashoka first built it. A stupa is a dome-shaped Buddhist monument."
+  ],
+  "quiz": [
+   {
+    "q": "Which of these forts is in Hyderabad? (AISSEE 2026)",
+    "options": [
+     "Amber Fort",
+     "Golconda Fort",
+     "Red Fort",
+     "Gwalior Fort"
+    ],
+    "answer": 1,
+    "why": "Golconda Fort is in Hyderabad, Telangana. Amber Fort is in Jaipur and the Red Fort is in Delhi.",
+    "topic": "Monuments and heritage"
+   },
+   {
+    "q": "The tallest statue in the world is in India. What is it called? (AISSEE 2026)",
+    "options": [
+     "Statue of Equality",
+     "Statue of Belief",
+     "Statue of Unity",
+     "Thiruvalluvar Statue"
+    ],
+    "answer": 2,
+    "why": "The Statue of Unity in Gujarat is 182 metres tall. It shows Sardar Patel.",
+    "topic": "Monuments and heritage"
+   },
+   {
+    "q": "Madhubani painting comes from which state? (AISSEE 2026)",
+    "options": [
+     "Bihar",
+     "Kerala",
+     "Punjab",
+     "Assam"
+    ],
+    "answer": 0,
+    "why": "Madhubani is a place in Bihar. The art is also called Mithila painting.",
+    "topic": "Monuments and heritage"
+   },
+   {
+    "q": "Which of these planets has no rings? (AISSEE 2026)",
+    "options": [
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Venus"
+    ],
+    "answer": 3,
+    "why": "Venus has no rings. Jupiter, Saturn, Uranus and Neptune all have rings.",
+    "topic": "Space and ISRO"
+   },
+   {
+    "q": "In which year did Gandhiji go on the Dandi March? (AISSEE 2026)",
+    "options": [
+     "1919",
+     "1930",
+     "1942",
+     "1947"
+    ],
+    "answer": 1,
+    "why": "He walked to Dandi in March and April 1930 to break the unfair salt law.",
+    "topic": "Freedom struggle"
+   },
+   {
+    "q": "What is the capital of the United Arab Emirates (UAE)? (AISSEE 2026)",
+    "options": [
+     "Abu Dhabi",
+     "Dubai",
+     "Sharjah",
+     "Doha"
+    ],
+    "answer": 0,
+    "why": "Abu Dhabi is the capital. Dubai is the biggest city of the UAE. Doha is the capital of Qatar.",
+    "topic": "World: countries and currencies"
+   },
+   {
+    "q": "Why is Bachendri Pal famous? (AISSEE 2026)",
+    "options": [
+     "First Indian woman in space",
+     "First woman IPS officer of India",
+     "First Indian woman to climb Mount Everest",
+     "First woman President of India"
+    ],
+    "answer": 2,
+    "why": "She reached the top of Mount Everest in 1984.",
+    "topic": "World bodies and famous firsts"
+   },
+   {
+    "q": "Who found out that mosquitoes spread malaria? (AISSEE 2026)",
+    "options": [
+     "Edward Jenner",
+     "Alexander Fleming",
+     "Louis Pasteur",
+     "Ronald Ross"
+    ],
+    "answer": 3,
+    "why": "Ronald Ross made this discovery in India in 1897. He won the Nobel Prize in 1902.",
+    "topic": "Inventions and scientists"
+   },
+   {
+    "q": "Which city is the host of the first World Girmitiya Games in January 2027?",
+    "options": [
+     "Mumbai",
+     "Kolkata",
+     "Chennai",
+     "Bhubaneswar"
+    ],
+    "answer": 1,
+    "why": "The games are in Kolkata from 3 to 5 January 2027.",
+    "topic": "Current affairs"
+   },
+   {
+    "q": "Parakram and Prashast are new fast patrol ships. Who will use them?",
+    "options": [
+     "Indian Coast Guard",
+     "Indian Army",
+     "Indian Air Force",
+     "Indian Railways"
+    ],
+    "answer": 0,
+    "why": "They are the first two of 14 fast patrol ships for the Indian Coast Guard.",
+    "topic": "Current affairs"
+   }
+  ],
+  "fact": "The Hawa Mahal in Jaipur has 953 small windows. They let the breeze in, and the royal ladies could watch the street without being seen.",
+  "word": {
+   "word": "Heritage",
+   "meaning": "Special things passed down to us from the past, such as buildings, art and customs",
+   "example": "The Taj Mahal is a part of India's heritage."
+  }
  }
 ]
